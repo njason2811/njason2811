@@ -5,10 +5,6 @@
   <a href="mailto:jasnguyen@umass.edu"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="assets/terminal.svg" width="760" alt="Animated terminal: Jason Nguyen, CS at UMass Amherst, interested in machine learning, NLP and computer vision, first author of UpstreamQA (NeurIPS 2025 workshop), Snoopsie (3rd of 196 at HackUMass 2026) and TickTector (Hackachusetts 2026), from Lincoln, NE, looking for SWE and AI/ML internships." />
-</p>
-
 ## Projects
 
 <table>
